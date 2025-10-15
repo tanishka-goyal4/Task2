@@ -1,0 +1,48 @@
+@font-face {
+    font-family: f;
+    src: url(./CERAGLOW.ttf);
+}
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body {
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+    background-image: url(https://images.pexels.com/photos/115491/pexels-photo-115491.jpeg);
+    background-size: cover;
+    background-position: center;
+    align-items: center;
+    padding-top: 100px;
+    text-align: center;
+}
+
+
+h1{
+    color:rgb(239, 239, 241);
+    font-family:f;
+    font-size: 100px;   
+    font-weight: bold;
+    text-transform: uppercase;
+    padding-bottom: 330px;
+}
+
+button{
+    font-size: 50px;
+    font-family: f;
+    font-weight: 600;
+    text-transform: capitalize;
+    padding: 0 10px;
+    padding-top: 5px;
+    background-color: transparent;
+    color: white;
+    border-radius: 5px;
+    margin-top: -100px;
+}
